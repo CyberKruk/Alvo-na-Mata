@@ -1,0 +1,19 @@
+html,
+body {
+  margin: 0;
+  height: 100%;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #080d08;
+}
+
+canvas {
+  width: min(100vw, 133.33vh);
+  aspect-ratio: 4 / 3;
+  cursor: none;
+  user-select: none;
+}
