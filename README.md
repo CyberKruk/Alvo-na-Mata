@@ -4,7 +4,7 @@
 
 **Jogo de tiro visto de cima: sobreviva às três fases e derrote os javalis da mata.**
 
-[**Jogar agora →**](https://cyberkruk.github.io/alvo-na-mata/)
+[**Jogar agora →**](https://cyberkruk.github.io/Alvo-na-Mata/)
 
 ![HTML](https://img.shields.io/badge/HTML-0b1512?style=flat-square&logo=html5&logoColor=3ddc6a)
 ![CSS](https://img.shields.io/badge/CSS-0b1512?style=flat-square&logo=css3&logoColor=3ddc6a)
