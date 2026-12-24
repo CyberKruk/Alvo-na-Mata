@@ -72,6 +72,27 @@ Os javalis de guerra, no terreno coberto de névoa.
 
 <img src="imagens/fase-3.jpg" alt="Fase 3, no terreno com névoa" width="100%">
 
+### Outras telas
+
+<table>
+  <tr>
+    <td width="50%"><img src="imagens/tutorial.jpg" alt="Tela de instruções"></td>
+    <td width="50%"><img src="imagens/aviso-fase.jpg" alt="Aviso de início da primeira fase"></td>
+  </tr>
+  <tr align="center">
+    <td>Instruções</td>
+    <td>Início da caçada</td>
+  </tr>
+  <tr>
+    <td><img src="imagens/derrota.jpg" alt="Tela de Game Over"></td>
+    <td><img src="imagens/vitoria.jpg" alt="Tela de vitória"></td>
+  </tr>
+  <tr align="center">
+    <td>Game Over</td>
+    <td>Vitória</td>
+  </tr>
+</table>
+
 ---
 
 ## Como funciona por dentro
